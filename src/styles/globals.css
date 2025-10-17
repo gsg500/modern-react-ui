@@ -1,0 +1,27 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --bg: #0B0F14;
+    --panel: #101622;
+    --muted: #7A8699;
+    --radius-card: 12px;
+    --radius-modal: 20px;
+  }
+  html { scroll-behavior: smooth; }
+  body {
+    @apply bg-[var(--bg)] text-white antialiased;
+    font-feature-settings: "cv02","cv03","cv04","cv11";
+  }
+}
+
+@layer utilities {
+  .glass {
+    @apply bg-white/5 backdrop-blur-md border border-white/10 shadow-card;
+  }
+  .ringed {
+    @apply ring-1 ring-inset ring-white/10;
+  }
+}

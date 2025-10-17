@@ -1,0 +1,10 @@
+:root[data-theme="light"] {
+  --bg: #ffffff;
+  --panel: #f6f7fb;
+  --muted: #4b5563;
+}
+:root[data-theme="dark"] {
+  --bg: #0B0F14;
+  --panel: #101622;
+  --muted: #7A8699;
+}
