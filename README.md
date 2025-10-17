@@ -308,7 +308,7 @@ npm run test:coverage
 
 Este projeto está sob a licença MIT. Veja o arquivo [LICENSE](LICENSE) para detalhes.
 
-## 🙏 Agradecimentos
+## Documentação
 
 - [React](https://reactjs.org/) - Biblioteca de UI
 - [Vite](https://vitejs.dev/) - Build tool
@@ -317,3 +317,5 @@ Este projeto está sob a licença MIT. Veja o arquivo [LICENSE](LICENSE) para de
 - [Framer Motion](https://www.framer.com/motion/) - Animações
 - [Recharts](https://recharts.org/) - Gráficos
 - [Zustand](https://zustand-demo.pmnd.rs/) - Estado global
+
+  Guilherme Santos Gomes
